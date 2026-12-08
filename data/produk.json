@@ -1,0 +1,6 @@
+[
+    {"id":1,"kategori":"tas","nama":"Sling Bag (Cordura Waterproof)","harga":75000,"stok":10,"gambar":"tas-1.jpg","diarsipkan":false,"bahan":"Cordura Waterproof"},
+    {"id":2,"kategori":"tas","nama":"Sling Bag Pouch (Cordura Waterproof)","harga":75000,"stok":10,"gambar":"tas-2.jpg","diarsipkan":false,"bahan":"Cordura Waterproof"},
+    {"id":3,"kategori":"kaos","nama":"Kaos There Lines (Cotton Combed 30s)","harga":75000,"stok":20,"gambar":"kaos-1.jpg","diarsipkan":false,"bahan":"Cotton Combed 30s","ukuran":["S","M","L","XL","2XL"]},
+    {"id":4,"kategori":"kaos","nama":"Kaos THRLNS Set (Cotton Combed 30s)","harga":75000,"stok":20,"gambar":"kaos-2.jpg","diarsipkan":false,"bahan":"Cotton Combed 30s","ukuran":["S","M","L","XL","2XL"]}
+]

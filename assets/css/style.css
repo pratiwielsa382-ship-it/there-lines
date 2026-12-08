@@ -1,0 +1,83 @@
+:root{--hitam:#0b0b0b;--garis:#e4e4e4;--redup:#777}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',system-ui,'Segoe UI',Arial,sans-serif;background:#fff;color:var(--hitam);line-height:1.5}
+a{color:inherit;text-decoration:none}
+img{max-width:100%}
+
+/* NAVBAR (gaya OutKit) */
+.nav{display:flex;align-items:center;gap:14px;padding:14px 20px;border-bottom:1px solid var(--garis);background:#fff;position:sticky;top:0;z-index:20}
+.logo{width:46px;height:46px;border:2px solid #000;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:15px;flex:none}
+.cari{flex:1;display:flex;align-items:center;border:1px solid var(--garis);border-radius:10px;padding:0 12px;max-width:520px}
+.cari input{flex:1;border:0;outline:0;padding:12px 0;font-size:15px;background:transparent;min-width:0}
+.cari button{border:0;background:none;cursor:pointer;font-size:16px}
+.burger{margin-left:auto;background:none;border:0;font-size:28px;cursor:pointer}
+.menu{display:none;position:absolute;right:20px;top:68px;background:#fff;border:1px solid var(--garis);border-radius:12px;min-width:230px;box-shadow:0 12px 30px rgba(0,0,0,.15);overflow:hidden}
+.menu.buka{display:block}
+.menu a{display:block;padding:14px 18px;border-bottom:1px solid var(--garis)}
+.menu a:last-child{border:0}.menu a:hover{background:#f2f2f2}
+
+/* HERO (gaya Winners Kit) */
+.hero{background:var(--hitam);color:#fff;text-align:center;padding:70px 20px 50px;overflow:hidden}
+.hero h1{font-size:clamp(60px,15vw,180px);line-height:.92;font-weight:900;letter-spacing:-.03em}
+.hero .garis{color:transparent;-webkit-text-stroke:2px #fff}
+.hero p{margin:24px 0 28px;color:#bbb;letter-spacing:.2em;text-transform:uppercase;font-size:13px}
+.pill{display:inline-block;border:2px solid #fff;background:#2a2a2a;color:#fff;border-radius:999px;padding:18px 70px;font-weight:700;letter-spacing:.05em;transition:.2s}
+.pill:hover{background:#fff;color:#000}
+.dots{display:flex;gap:10px;justify-content:center;margin-top:34px}
+.dots span{width:12px;height:12px;border-radius:50%;background:#666}
+.dots .on{width:50px;border-radius:8px;background:#ddd}
+.strip{display:flex;justify-content:space-between;padding:18px 20px;border-bottom:1px solid var(--garis);max-width:1200px;margin:auto}
+
+/* KATALOG (gaya katalog There Lines) */
+.wrap{max-width:1200px;margin:auto;padding:30px 20px 60px}
+.judul{text-align:center;margin:30px 0 24px}
+.judul h2{font-size:34px}.judul p{color:var(--redup)}
+.filter{display:flex;gap:10px;justify-content:center;margin-bottom:28px;flex-wrap:wrap}
+.chip{border:1px solid #000;border-radius:999px;padding:8px 22px;font-size:14px;font-weight:600}
+.chip.aktif,.chip:hover{background:#000;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:24px}
+.kartu{border:1px solid var(--garis);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;background:#fff}
+.kartu .foto{aspect-ratio:1/1;background:#f3f3f3;display:grid;place-items:center}
+.kartu .foto img{width:100%;height:100%;object-fit:contain}
+.kartu .isi{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.kartu .isi .btn{margin-top:auto}
+.badge{display:inline-block;background:#000;color:#fff;font-size:11px;padding:2px 10px;border-radius:6px;text-transform:uppercase;letter-spacing:.06em;align-self:flex-start}
+.badge.putih{background:#fff;color:#000;border:1px solid #000}
+.harga{font-weight:800;font-size:18px}
+.stok{font-size:13px;color:var(--redup)}
+
+/* TOMBOL */
+.btn{display:block;width:100%;text-align:center;background:#000;color:#fff;border:2px solid #000;padding:12px;border-radius:8px;font-weight:700;cursor:pointer;font-size:15px;transition:.2s}
+.btn:hover{background:#fff;color:#000}
+.btn.mati{background:#ccc;border-color:#ccc;color:#666;pointer-events:none}
+.btn.kecil{display:inline-block;width:auto;padding:6px 14px;font-size:13px}
+.btn.outline{background:#fff;color:#000}.btn.outline:hover{background:#000;color:#fff}
+.btn.bahaya{background:#fff;color:#b00020;border-color:#b00020}.btn.bahaya:hover{background:#b00020;color:#fff}
+.btn:disabled{background:#ccc;border-color:#ccc;color:#666;cursor:not-allowed}
+
+footer{background:#000;color:#aaa;text-align:center;padding:26px;font-size:14px}
+footer a{color:#fff;margin:0 10px}
+.alert{padding:14px 18px;border-radius:10px;margin-bottom:20px;border:1px solid #000}
+.alert.ok{background:#000;color:#fff}.alert.err{background:#fff;border-color:#b00020;color:#b00020}
+
+/* DETAIL & FORM */
+.detail{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+@media(max-width:760px){.detail{grid-template-columns:1fr}.pill{padding:16px 50px}}
+.baris{margin-bottom:16px}
+label{display:block;font-weight:600;margin-bottom:6px;font-size:14px}
+input[type=text],input[type=number],input[type=password],select{width:100%;padding:12px;border:1px solid #bbb;border-radius:8px;font-size:15px;background:#fff}
+input:focus,select:focus{outline:2px solid #000}
+.ukuran{display:flex;gap:10px;flex-wrap:wrap}
+.ukuran label{display:inline-flex;gap:6px;align-items:center;font-weight:500;border:1px solid #bbb;padding:6px 12px;border-radius:8px;margin:0}
+
+/* ADMIN */
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:12px 10px;border-bottom:1px solid var(--garis);text-align:left;vertical-align:middle}
+th{background:#000;color:#fff}
+.thumb{width:56px;height:56px;object-fit:cover;border-radius:8px;background:#f3f3f3}
+.statistik{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-bottom:28px}
+.stat{border:1px solid #000;border-radius:12px;padding:18px}.stat b{display:block;font-size:30px}
+.tabel-scroll{overflow-x:auto}
+.aksi{display:flex;gap:6px;flex-wrap:wrap}.aksi form{display:inline}
+.login{max-width:380px;margin:60px auto}
+.info img{width:100%;border:1px solid var(--garis);border-radius:12px}
